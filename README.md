@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@whittlem](https://github.com/whittlem) in [whittlem/pycryptobot](https://github.com/whittlem/pycryptobot).** Imported under the **Apache-2.0** license with the original commit history, license, and credits preserved.
+
+---
+
 # Python Crypto Bot v8.2.4 (pycryptobot)
 
 [![Docker](https://github.com/whittlem/pycryptobot/actions/workflows/container.yml/badge.svg)](https://github.com/whittlem/pycryptobot/actions/workflows/container.yml/badge.svg) [![Tests](https://github.com/whittlem/pycryptobot/actions/workflows/unit-tests.yml/badge.svg)](https://github.com/whittlem/pycryptobot/actions/workflows/unit-tests.yml/badge.svg)
